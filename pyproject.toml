@@ -1,0 +1,17 @@
+[project]
+name = "chaosgambit"
+version = "0.1.0"
+description = "A human-like, ~2000 Elo chess engine that only wants to sacrifice material and attack."
+requires-python = ">=3.9"
+dependencies = ["chess>=1.10"]
+
+[project.scripts]
+chaosgambit = "chaosgambit.uci:main"
+chaosgambit-play = "chaosgambit.play:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["chaosgambit"]
